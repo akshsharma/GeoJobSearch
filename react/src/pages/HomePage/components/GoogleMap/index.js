@@ -17,7 +17,7 @@ function MyComponent() {
     /* adds an ID and API access key (to use Google maps) */
     const { isLoaded } = useJsApiLoader({
         id: 'google-map-script',
-        googleMapsApiKey: "SECRET"
+        googleMapsApiKey: process.env.REACT_APP_GOOGLE_MAPS_API_KEY
     })
 
     /* declares the setMap variable to null */
